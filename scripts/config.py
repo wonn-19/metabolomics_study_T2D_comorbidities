@@ -21,3 +21,17 @@ SEED = 42
 SF_MHZ = 600.13                                                   # spectrometer frequency
 # NMR runs: R2 = batch 1, R3 = batch 2 (manuscript naming)
 BATCH_NAME = {"R2": "batch 1", "R3": "batch 2"}
+
+
+def read_id_list(path):
+    """Read one study code per line (blank lines and lines starting with # are ignored)."""
+    if not path.exists():
+        return []
+    lines = (ln.strip() for ln in path.read_text().splitlines())
+    return [ln for ln in lines if ln and not ln.startswith("#")]
+
+
+# Samples listed in the batch 1 (R2) sample sheet that have no spectrum in the exported matrix and must be
+# dropped so the sheet rows line up with the spectra. Study codes are kept out of the public code: list them,
+# one per line, in data/excluded_samples_R2.txt (not committed; see data/README.md).
+EXCLUDED_R2 = read_id_list(DATA / "excluded_samples_R2.txt")
