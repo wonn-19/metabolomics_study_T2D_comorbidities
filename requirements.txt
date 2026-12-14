@@ -1,0 +1,11 @@
+# Python 3.11 or later. Versions are the ones the scripts were last run with; replace them with the
+# versions installed on the computer used for the manuscript analyses before publishing.
+numpy>=2.0
+scipy>=1.14
+pandas>=2.2
+statsmodels>=0.14
+scikit-learn>=1.5
+matplotlib>=3.9
+openpyxl>=3.1
+inmoose>=0.7        # ComBat batch correction (01_preprocessing.py)
+# Optional, for 05b_pca_plsda_4groups_ropls.R:  R >= 4.3 with ropls (Bioconductor) and ggplot2
