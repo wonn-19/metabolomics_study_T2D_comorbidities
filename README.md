@@ -2,7 +2,7 @@
 
 Analysis code for the manuscript:
 
-> Thet Tun WS, et al. * Plasma metabolic signatures in treated type 2 diabetes with hypertension and chronic kidney disease: ¹H NMR metabolomics in Northeast Thailand.* (submitted)
+> * Plasma metabolic signatures in treated type 2 diabetes with hypertension and chronic kidney disease: ¹H NMR metabolomics in Northeast Thailand.* (submitted)
 
 The study compared fasting plasma ¹H NMR profiles (600 MHz, CPMG; 38 metabolite features) of 733 adults:
 healthy controls (n = 330), type 2 diabetes alone (DM, n = 199), diabetes with hypertension (DM_HT, n = 124)
@@ -85,4 +85,5 @@ Code: MIT licence (see `LICENSE`).
 
 ## Contact
 
-Wonn Shweyi Thet Tun, Faculty of Medicine, Khon Kaen University, Thailand — wonnshweyi.t@kkumail.com
+Questions about the code: please open an issue in this repository, or contact the corresponding author
+(contact details in the published article).
