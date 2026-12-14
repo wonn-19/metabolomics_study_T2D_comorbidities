@@ -2,7 +2,7 @@
 
 Analysis code for the manuscript:
 
-> * Plasma metabolic signatures in treated type 2 diabetes with hypertension and chronic kidney disease: ¹H NMR metabolomics in Northeast Thailand.* (submitted)
+> * Plasma metabolic signatures in treated type 2 diabetes with hypertension and chronic kidney disease: ¹H NMR metabolomics in Northeast Thailand.* 
 
 The study compared fasting plasma ¹H NMR profiles (600 MHz, CPMG; 38 metabolite features) of 733 adults:
 healthy controls (n = 330), type 2 diabetes alone (DM, n = 199), diabetes with hypertension (DM_HT, n = 124)
